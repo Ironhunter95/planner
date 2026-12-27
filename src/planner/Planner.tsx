@@ -8,7 +8,8 @@ import { createStore, type Store } from "./store";
 
 const ICONS: Record<string, React.ReactNode> = {
   Today: <><circle cx="12" cy="12" r="8.5" /><path d="M12 7v5l3.5 2" /></>,
-  Week: <><rect x="3.5" y="5" width="17" height="15" rx="3" /><path d="M8 5v15M16 5v15M3.5 10h17" /></>,
+  Week: <path d="M5 6v12M9.7 6v12M14.3 6v12M19 6v12" />,
+  Calendar: <><rect x="4" y="5" width="16" height="15" rx="3" /><path d="M4 10h16M8.5 3v4M15.5 3v4" /><circle cx="12" cy="15" r="1.4" /></>,
   Tasks: <path d="M4 7l1.8 1.8L9 5.5M4 16l1.8 1.8L9 14.5M12.5 7.5H20M12.5 16.5H20" />,
   Life: <path d="M12 20s-7.5-4.6-7.5-10A4.3 4.3 0 0112 7.4 4.3 4.3 0 0119.5 10c0 5.4-7.5 10-7.5 10z" />,
   Year: <>{[6, 12, 18].flatMap((y) => [6, 12, 18].map((x) => <circle key={`${x}${y}`} cx={x} cy={y} r="2.3" />))}</>,

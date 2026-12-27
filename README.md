@@ -39,6 +39,8 @@ Copy `.env.example` to `.env.local`, fill it in, then:
 | `src/lib/db.ts` | The Postgres connection and tables. |
 | `public/sw.js` | Keeps the app's own files on the device for offline use. |
 
+Calendar events live in the `events` collection. They happen on their date; Life items stay due until ticked.
+
 Each item is one row in `planner_docs`: a collection, an id and its fields as JSON.
 If two devices change the same field, the last change to reach the server wins.
 

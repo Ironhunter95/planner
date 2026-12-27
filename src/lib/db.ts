@@ -4,7 +4,7 @@ import postgres from "postgres";
 /** Everything the planner stores is a small JSON document: a collection, an id and its fields. */
 export const COLLECTIONS = [
   "days", "weeks", "goals", "milestones", "ideas", "tasks",
-  "life", "routines", "checks", "money", "config",
+  "life", "routines", "checks", "money", "config", "events",
 ] as const;
 
 export type Doc = { c: string; id: string; data: Record<string, unknown> };
