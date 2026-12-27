@@ -1,0 +1,11 @@
+node_modules
+.next
+.env
+.env.*
+!.env.example
+.vercel
+next-env.d.ts
+*.tsbuildinfo
+# your plan is personal: import it in the app, never commit it
+my-plan*.json
+planner-backup*.json
